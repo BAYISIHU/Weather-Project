@@ -1,0 +1,60 @@
+/* 全局样式，让页面更美观 */
+body {
+    font-family: sans-serif;
+    background-color: #f4f7f9;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+/* --- 从这里开始你的任务 --- */
+/*9月14日*/
+/* TODO: 任务 #1 - 小时预报容器 (.hourly-forecast)
+   - 移除列表的默认圆点样式
+   - 移除浏览器默认的左侧内边距
+   - 【可选挑战】让整个 ul 在页面中居中显示 */
+.hourly-forecast {
+    list-style-type: none;
+     padding: 0; /* 移除浏览器默认的 padding-left */
+     text-align: center;
+}
+/* TODO: 任务 #2 - 每个小时的预报项 (.hour-item)
+   - 使用 display 属性让它们水平排列
+   - 设置宽度为 100px
+   - 设置 15px 的内边距 (padding)
+   - 设置 1px 的浅灰色 (#e0e0e0) 实线边框
+   - 设置 10px 的外边距 (margin)
+   - 设置背景颜色为淡蓝色 (#f0f8ff)
+   - 将内部文字水平居中
+   - 鼠标悬停时，光标变为小手 */
+.hour-item {
+
+    display: inline-block;  /*- 使用 display 属性让它们水平排列*/
+    width: 100px; /*- 设置宽度为 100px*/
+    padding: 15px;/*   - 设置 15px 的内边距 (padding)*/
+    border: 1px solid #e0e0e0 ;/*   - 设置 1px 的浅灰色 (#e0e0e0) 实线边框*/
+    margin-inline: 10px;/*   - 设置 10px 的外边距 (margin)*/
+    background-color: #f0f8ff;/* - 设置背景颜色为淡蓝色 (#f0f8ff)*/
+    text-align: center;/*将内部文字水平居中*/
+    cursor: pointer;/*- 鼠标悬停时，光标变为小手 */
+}
+
+
+/* 预报项内部元素的样式 (无需修改) */
+.hour-item .time {
+    font-size: 14px;
+    color: #555;
+}
+
+.hour-item .icon {
+    font-size: 24px;
+    margin: 8px 0;
+}
+
+.hour-item .temp {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
